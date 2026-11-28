@@ -59,7 +59,8 @@ A estrutura planejada para organizar os arquivos do projeto é:
 uniconnect/
 ├── crud/                           # Interface gráfica em Python para o CRUD de instituições
 ├── docs/                           # Escopo e regras do projeto
-    └── evidencias/                 # Prints de validação final do banco e do CRUD dentro de docs/
+    └── evidencias/                 # Prints de validação final do banco e do CRUD 
+    └── planos_execucao/            # Planos de execução das consultas e índices
 ├── modelo_fisico/                  # Diagrama Entidade-Relacionamento (DER) 
 ├── scripts/
 │   ├── ddl.sql/                    
