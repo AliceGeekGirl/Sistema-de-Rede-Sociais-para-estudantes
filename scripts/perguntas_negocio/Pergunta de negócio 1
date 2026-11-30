@@ -1,4 +1,4 @@
--- Quais publicações geram maior engajamento entre os estudantes, considerando a quantidade de curtidas e comentários recebidos?
+-- Quais são as 10 publicações com maior engajamento na plataforma UniConnect, considerando a quantidade de curtidas e comentários recebidos?
 
 
 SELECT TOP 10
